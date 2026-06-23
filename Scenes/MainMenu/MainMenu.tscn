@@ -1,0 +1,64 @@
+[gd_scene load_steps=4 format=3 uid="uid://rg160gtivm0g"]
+
+[ext_resource type="Script" uid="uid://cttbb1lm0mug4" path="res://Scenes/MainMenu/MainMenu.gd" id="1_kowq5"]
+[ext_resource type="PackedScene" uid="uid://xt1oux20nrlb" path="res://Scenes/Audio/AudioSetting.tscn" id="3_f0l23"]
+[ext_resource type="Texture2D" uid="uid://ctkkxrxr2tq0m" path="res://Assets/Background/Untitled.png" id="3_x4kti"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_kowq5")
+audio_setting = ExtResource("3_f0l23")
+
+[node name="Panel" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_x4kti")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -87.5
+offset_top = -64.0
+offset_right = 87.5
+offset_bottom = 64.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Echoes Of The Hunger "
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Start"
+
+[node name="AudioSettingButton" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Audio Setting"
+
+[node name="QuitButton" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Quit
+"
+
+[connection signal="button_down" from="Panel/VBoxContainer/StartButton" to="." method="_on_start_button_button_down"]
+[connection signal="button_up" from="Panel/VBoxContainer/StartButton" to="." method="_on_start_button_button_up"]
+[connection signal="button_down" from="Panel/VBoxContainer/AudioSettingButton" to="." method="_on_audio_setting_button_button_down"]
+[connection signal="button_up" from="Panel/VBoxContainer/AudioSettingButton" to="." method="_on_audio_setting_button_button_up"]
+[connection signal="button_down" from="Panel/VBoxContainer/QuitButton" to="." method="_on_quit_button_button_down"]
+[connection signal="button_up" from="Panel/VBoxContainer/QuitButton" to="." method="_on_quit_button_button_up"]

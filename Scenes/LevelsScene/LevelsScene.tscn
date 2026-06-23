@@ -1,0 +1,71 @@
+[gd_scene load_steps=3 format=3 uid="uid://bo412uio0gwta"]
+
+[ext_resource type="Script" uid="uid://csfel1idsygn1" path="res://Scenes/LevelsScene/LevelsScene.gd" id="1_x24c0"]
+[ext_resource type="Texture2D" uid="uid://ctkkxrxr2tq0m" path="res://Assets/Background/Untitled.png" id="4_cqpfg"]
+
+[node name="LevelsScrene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_x24c0")
+
+[node name="Panel" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_cqpfg")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Options" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "Levels"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Level1" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Level 1"
+
+[node name="Level2" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Level 2"
+
+[node name="Level3" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Level 3"
+
+[node name="Level4" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Level 4"
+
+[node name="Level5" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Level 5"
+
+[node name="Home" type="Button" parent="Panel/VBoxContainer"]
+layout_mode = 2
+text = "Home"
+
+[connection signal="pressed" from="Panel/VBoxContainer/Level1" to="." method="_on_level_1_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/Level2" to="." method="_on_level_2_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/Level3" to="." method="_on_level_3_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/Level4" to="." method="_on_level_4_pressed"]
+[connection signal="pressed" from="Panel/VBoxContainer/Level5" to="." method="_on_level_5_pressed"]
+[connection signal="button_down" from="Panel/VBoxContainer/Home" to="." method="_on_home_button_down"]
+[connection signal="button_up" from="Panel/VBoxContainer/Home" to="." method="_on_home_button_up"]

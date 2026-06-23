@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ck3lgiw5b483a"
+path="res://.godot/imported/JDSherbert - Nostalgia Music Pack - Sports Lessons.wav-e4ed9f1e5a3c1e01364c84a52898246c.sample"
+
+[deps]
+
+source_file="res://Assets/BGM/JDSherbert - Nostalgia Music Pack [FREE]/JDSherbert - Nostalgia Music Pack [FREE]/wav/JDSherbert - Nostalgia Music Pack - Sports Lessons.wav"
+dest_files=["res://.godot/imported/JDSherbert - Nostalgia Music Pack - Sports Lessons.wav-e4ed9f1e5a3c1e01364c84a52898246c.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

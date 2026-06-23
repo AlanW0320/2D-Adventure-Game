@@ -1,0 +1,95 @@
+[gd_scene load_steps=9 format=3 uid="uid://bbxpcj03gfvd3"]
+
+[ext_resource type="Script" uid="uid://bbnkdrla0wdrp" path="res://Scripts/Enemy_Script/slime.gd" id="1_5v4nu"]
+[ext_resource type="Texture2D" uid="uid://dyfvy45aty5h6" path="res://Enemy/Slime/Idle-Run (44x30).png" id="1_j1mmh"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lqmp5"]
+radius = 11.0083
+height = 30.0163
+
+[sub_resource type="Animation" id="Animation_djev4"]
+resource_name = "Hit"
+step = 0.1
+
+[sub_resource type="Animation" id="Animation_5v4nu"]
+resource_name = "Move"
+length = 0.9
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.09, 0.18, 0.27, 0.36, 0.45, 0.54, 0.63, 0.72, 0.81),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+}
+
+[sub_resource type="Animation" id="Animation_lqmp5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_djev4"]
+_data = {
+&"Hit": SubResource("Animation_djev4"),
+&"Move": SubResource("Animation_5v4nu"),
+&"RESET": SubResource("Animation_lqmp5")
+}
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5v4nu"]
+radius = 10.5357
+height = 30.9632
+
+[node name="Slime" type="CharacterBody2D"]
+z_index = -1
+collision_layer = 6
+collision_mask = 3
+script = ExtResource("1_5v4nu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2, -7)
+rotation = 1.57952
+shape = SubResource("CapsuleShape2D_lqmp5")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_djev4")
+}
+autoplay = "Move"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-2, -9)
+rotation = -6.28319
+scale = Vector2(0.709, 0.646)
+texture = ExtResource("1_j1mmh")
+flip_h = true
+hframes = 10
+frame = 1
+
+[node name="HitBox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+position = Vector2(-2.5, -7.5)
+rotation = -1.59698
+shape = SubResource("CapsuleShape2D_5v4nu")
+debug_color = Color(0, 0.635006, 0.422362, 0.42)
+
+[connection signal="area_entered" from="HitBox" to="." method="_on_hit_box_area_entered"]
+[connection signal="body_entered" from="HitBox" to="." method="_on_hit_box_body_entered"]

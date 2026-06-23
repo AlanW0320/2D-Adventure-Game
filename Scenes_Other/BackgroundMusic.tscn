@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dylipee2jn4d8"]
+
+[ext_resource type="AudioStream" uid="uid://c0mvhb8wh2pgn" path="res://Assets/BGM/time_for_adventure.mp3" id="1_fnn4p"]
+
+[node name="BackgroundMusic" type="AudioStreamPlayer2D"]
+stream = ExtResource("1_fnn4p")
+autoplay = true

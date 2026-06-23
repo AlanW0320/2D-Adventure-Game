@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://cxubni3a1mq4y"]
+
+[ext_resource type="Script" uid="uid://bt3a4gvv8ebap" path="res://Scenes/Levels/Level 1/area1.gd" id="1_1pj7s"]
+[ext_resource type="Texture2D" uid="uid://dc0khm4arvpyt" path="res://Assets/Object/Portal/pngegg.png" id="1_gjlto"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bxvbf"]
+size = Vector2(61, 62)
+
+[node name="victory area" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_1pj7s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_bxvbf")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.13, 0.13)
+texture = ExtResource("1_gjlto")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

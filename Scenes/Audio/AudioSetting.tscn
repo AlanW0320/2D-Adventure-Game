@@ -1,0 +1,84 @@
+[gd_scene load_steps=3 format=3 uid="uid://xt1oux20nrlb"]
+
+[ext_resource type="Script" uid="uid://bydnwpmtk0nty" path="res://Scenes/Audio/AudioSetting.gd" id="1_0xpgy"]
+[ext_resource type="Texture2D" uid="uid://ctkkxrxr2tq0m" path="res://Assets/Background/Untitled.png" id="2_n07rf"]
+
+[node name="AudioSetting" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0xpgy")
+
+[node name="Panel" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -84.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_n07rf")
+
+[node name="Options" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -250.0
+offset_right = 250.0
+offset_bottom = 200.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 50
+text = "Audio Setting"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Home" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 525.0
+offset_right = 300.0
+offset_bottom = 575.0
+text = "Home"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -190.5
+offset_top = -67.0
+offset_right = 190.5
+offset_bottom = 67.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Music" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Music"
+
+[node name="Music Bar" type="HScrollBar" parent="Panel/VBoxContainer"]
+layout_mode = 2
+value = 50.0
+
+[node name="Sound Effects" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Sound Effects"
+
+[node name="Sound Effects Bar" type="HScrollBar" parent="Panel/VBoxContainer"]
+layout_mode = 2
+value = 50.0
+
+[connection signal="button_down" from="Panel/Home" to="." method="_on_home_button_down"]
+[connection signal="button_up" from="Panel/Home" to="." method="_on_home_button_up"]
+[connection signal="scrolling" from="Panel/VBoxContainer/Music Bar" to="." method="_on_music_bar_scrolling"]
+[connection signal="scrolling" from="Panel/VBoxContainer/Sound Effects Bar" to="." method="_on_sound_effects_bar_scrolling"]

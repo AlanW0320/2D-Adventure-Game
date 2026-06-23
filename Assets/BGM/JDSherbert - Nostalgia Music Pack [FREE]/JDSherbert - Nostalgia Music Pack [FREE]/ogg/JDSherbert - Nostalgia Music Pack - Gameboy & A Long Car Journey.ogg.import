@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bpux51tc1jy6x"
+path="res://.godot/imported/JDSherbert - Nostalgia Music Pack - Gameboy & A Long Car Journey.ogg-afb5354588438b48a7c64ea1393f1cd4.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/BGM/JDSherbert - Nostalgia Music Pack [FREE]/JDSherbert - Nostalgia Music Pack [FREE]/ogg/JDSherbert - Nostalgia Music Pack - Gameboy & A Long Car Journey.ogg"
+dest_files=["res://.godot/imported/JDSherbert - Nostalgia Music Pack - Gameboy & A Long Car Journey.ogg-afb5354588438b48a7c64ea1393f1cd4.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

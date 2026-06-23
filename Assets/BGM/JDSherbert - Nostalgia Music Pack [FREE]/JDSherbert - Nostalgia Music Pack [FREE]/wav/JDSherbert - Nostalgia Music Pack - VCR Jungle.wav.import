@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c8ls6rhv8qfc6"
+path="res://.godot/imported/JDSherbert - Nostalgia Music Pack - VCR Jungle.wav-07c59e760a8fc1a85872f4a4b9a50fe5.sample"
+
+[deps]
+
+source_file="res://Assets/BGM/JDSherbert - Nostalgia Music Pack [FREE]/JDSherbert - Nostalgia Music Pack [FREE]/wav/JDSherbert - Nostalgia Music Pack - VCR Jungle.wav"
+dest_files=["res://.godot/imported/JDSherbert - Nostalgia Music Pack - VCR Jungle.wav-07c59e760a8fc1a85872f4a4b9a50fe5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

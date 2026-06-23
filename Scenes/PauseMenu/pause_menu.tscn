@@ -1,0 +1,94 @@
+[gd_scene load_steps=2 format=3 uid="uid://cukl8s4fevrq8"]
+
+[ext_resource type="Script" uid="uid://r32mqrad4b86" path="res://Scenes/PauseMenu/pause_menu.gd" id="1_3ax63"]
+
+[node name="PauseMenu" type="Control"]
+process_mode = 2
+layout_direction = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -576.0
+offset_bottom = -324.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_3ax63")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -150.0
+offset_right = 200.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="CenterContainer"]
+custom_minimum_size = Vector2(400, 300)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -49.0
+offset_top = -103.0
+offset_right = 49.0
+offset_bottom = 103.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Pause" type="Label" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 1
+text = "Pause"
+horizontal_alignment = 1
+
+[node name="Resume" type="Button" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+text = "Resume"
+
+[node name="Restart" type="Button" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+text = "Restart"
+
+[node name="Music" type="Label" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+text = "Music"
+horizontal_alignment = 1
+
+[node name="Music Bar" type="HScrollBar" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="Sound Effect" type="Label" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+text = "Sound Effect"
+horizontal_alignment = 1
+
+[node name="Sound Effect Bar" type="HScrollBar" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="Home" type="Button" parent="CenterContainer/Panel/VBoxContainer"]
+layout_mode = 2
+text = "Home"
+
+[connection signal="button_down" from="CenterContainer/Panel/VBoxContainer/Resume" to="." method="_on_resume_button_down"]
+[connection signal="button_up" from="CenterContainer/Panel/VBoxContainer/Resume" to="." method="_on_resume_button_up"]
+[connection signal="button_down" from="CenterContainer/Panel/VBoxContainer/Restart" to="." method="_on_restart_button_down"]
+[connection signal="button_up" from="CenterContainer/Panel/VBoxContainer/Restart" to="." method="_on_restart_button_up"]
+[connection signal="scrolling" from="CenterContainer/Panel/VBoxContainer/Music Bar" to="." method="_on_music_bar_scrolling"]
+[connection signal="scrolling" from="CenterContainer/Panel/VBoxContainer/Sound Effect Bar" to="." method="_on_sound_effect_bar_scrolling"]
+[connection signal="button_down" from="CenterContainer/Panel/VBoxContainer/Home" to="." method="_on_home_button_down"]
+[connection signal="button_up" from="CenterContainer/Panel/VBoxContainer/Home" to="." method="_on_home_button_up"]

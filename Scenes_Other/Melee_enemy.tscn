@@ -1,0 +1,52 @@
+[gd_scene load_steps=6 format=3 uid="uid://dki6bww5vtpp2"]
+
+[ext_resource type="Script" uid="uid://dp8eoveo25q5y" path="res://Scripts/Enemy_Script/melee_enemy.gd" id="1_m1htj"]
+[ext_resource type="SpriteFrames" uid="uid://dju2iravap6m0" path="res://AnimationSprite/Melee_enemy.tres" id="2_lp4of"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_doij8"]
+radius = 9.0
+height = 26.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pnbs3"]
+size = Vector2(15, 14.8125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f34u8"]
+size = Vector2(21.0625, 17.8594)
+
+[node name="Melee_Enemy" type="CharacterBody2D" groups=["Enemy"]]
+collision_layer = 4
+collision_mask = 35
+script = ExtResource("1_m1htj")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(117, 60)
+scale = Vector2(0.0472222, 0.0511112)
+sprite_frames = ExtResource("2_lp4of")
+animation = &"attack"
+frame = 11
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(116, 61)
+shape = SubResource("CapsuleShape2D_doij8")
+
+[node name="DetectionArea" type="Area2D" parent="."]
+collision_layer = 8
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea"]
+position = Vector2(116.5, 62.4063)
+shape = SubResource("RectangleShape2D_pnbs3")
+
+[node name="AttackHitBox" type="Area2D" parent="."]
+collision_layer = 16
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitBox"]
+position = Vector2(117, 64)
+shape = SubResource("RectangleShape2D_f34u8")
+debug_color = Color(0.985297, 0, 0.335169, 0.42)
+
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
+[connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_body_exited"]
+[connection signal="body_entered" from="AttackHitBox" to="." method="_on_attack_hit_box_body_entered"]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://44ceydl0mayr"
+path="res://.godot/imported/JDSherbert - Nostalgia Music Pack - Treehouse Party.mp3-182a4d4ef0d7cce24094aa5038477bc1.mp3str"
+
+[deps]
+
+source_file="res://Assets/BGM/JDSherbert - Nostalgia Music Pack [FREE]/JDSherbert - Nostalgia Music Pack [FREE]/mp3/JDSherbert - Nostalgia Music Pack - Treehouse Party.mp3"
+dest_files=["res://.godot/imported/JDSherbert - Nostalgia Music Pack - Treehouse Party.mp3-182a4d4ef0d7cce24094aa5038477bc1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

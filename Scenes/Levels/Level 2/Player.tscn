@@ -1,0 +1,92 @@
+[gd_scene load_steps=9 format=3 uid="uid://cfehs8kxombfe"]
+
+[ext_resource type="Script" path="res://Scripts/Player_Script/player.gd" id="1_kyqiw"]
+[ext_resource type="Texture2D" path="res://Player/Sprite/Player2.png" id="1_rpqav"]
+[ext_resource type="PackedScene" uid="uid://cukl8s4fevrq8" path="res://Scenes/PauseMenu/pause_menu.tscn" id="3_5p4uu"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kyqiw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gntrk"]
+size = Vector2(61, 26.75)
+
+[sub_resource type="Animation" id="Animation_gntrk"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+
+[sub_resource type="Animation" id="Animation_kyqiw"]
+resource_name = "attack"
+length = 0.7
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [1, 14, 15, 16, 17, 17, 1]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dewec"]
+_data = {
+&"RESET": SubResource("Animation_gntrk"),
+&"attack": SubResource("Animation_kyqiw")
+}
+
+[node name="Player" type="CharacterBody2D" groups=["Player"]]
+collision_layer = 2
+collision_mask = 21
+script = ExtResource("1_kyqiw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(86, 54)
+texture = ExtResource("1_rpqav")
+hframes = 5
+vframes = 5
+frame = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(85, 54)
+shape = SubResource("CapsuleShape2D_kyqiw")
+
+[node name="AttackHitBox" type="Area2D" parent="."]
+position = Vector2(17, 23)
+collision_layer = 32
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitBox"]
+position = Vector2(67.5, 32)
+shape = SubResource("RectangleShape2D_gntrk")
+debug_color = Color(0.973341, 0, 0.434678, 0.42)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+offset = Vector2(50, 15)
+zoom = Vector2(2, 2)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_dewec")
+}
+speed_scale = 1.8
+
+[node name="PauseMenu" parent="." instance=ExtResource("3_5p4uu")]
+offset_left = 47.0
+offset_top = 59.0
+offset_right = 47.0
+offset_bottom = 59.0
+
+[connection signal="body_entered" from="AttackHitBox" to="." method="_on_attack_hitbox_body_entered"]

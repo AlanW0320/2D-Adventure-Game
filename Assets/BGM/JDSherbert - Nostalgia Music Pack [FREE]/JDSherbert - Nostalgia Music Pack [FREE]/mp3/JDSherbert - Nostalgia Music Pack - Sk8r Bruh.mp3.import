@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c12yrdypipyq0"
+path="res://.godot/imported/JDSherbert - Nostalgia Music Pack - Sk8r Bruh.mp3-40e086780d0b835237d108c241b22dc9.mp3str"
+
+[deps]
+
+source_file="res://Assets/BGM/JDSherbert - Nostalgia Music Pack [FREE]/JDSherbert - Nostalgia Music Pack [FREE]/mp3/JDSherbert - Nostalgia Music Pack - Sk8r Bruh.mp3"
+dest_files=["res://.godot/imported/JDSherbert - Nostalgia Music Pack - Sk8r Bruh.mp3-40e086780d0b835237d108c241b22dc9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

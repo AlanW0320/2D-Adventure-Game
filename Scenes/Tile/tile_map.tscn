@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8da03l7dmu0y"]
+
+[ext_resource type="TileSet" uid="uid://drvjvanivawbh" path="res://Assets/tileset/default.tileSet.tres" id="1_forls"]
+
+[node name="TileMap" type="TileMap"]
+position = Vector2(-1, 2)
+tile_set = ExtResource("1_forls")
+collision_animatable = true
+collision_visibility_mode = 1
+format = 2

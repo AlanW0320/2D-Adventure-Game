@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cqxtij0pp13ud"
+path="res://.godot/imported/JDSherbert - Nostalgia Music Pack - Link Cable.wav-61b00915fe9e1768675e1639057a7947.sample"
+
+[deps]
+
+source_file="res://Assets/BGM/JDSherbert - Nostalgia Music Pack [FREE]/JDSherbert - Nostalgia Music Pack [FREE]/wav/JDSherbert - Nostalgia Music Pack - Link Cable.wav"
+dest_files=["res://.godot/imported/JDSherbert - Nostalgia Music Pack - Link Cable.wav-61b00915fe9e1768675e1639057a7947.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

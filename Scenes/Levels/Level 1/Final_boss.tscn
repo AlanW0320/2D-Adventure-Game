@@ -1,0 +1,116 @@
+[gd_scene load_steps=8 format=3 uid="uid://bpocrgoc6mbxq"]
+
+[ext_resource type="Script" uid="uid://b7ahxi3yiw4th" path="res://Scripts/Enemy_Script/final_boss.gd" id="1_4re5e"]
+[ext_resource type="SpriteFrames" uid="uid://c02bffwuyqyyn" path="res://AnimationSprite/Final_Boss_First_Form.tres" id="1_odkbm"]
+[ext_resource type="SpriteFrames" uid="uid://h72k1tlb346e" path="res://AnimationSprite/Final_Boss_Second_Form.tres" id="2_4re5e"]
+
+[sub_resource type="Resource" id="Resource_4re5e"]
+metadata/__load_path__ = "res://Scenes/toxic_effect.tscn"
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_666rq"]
+radius = 11.0
+height = 50.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4re5e"]
+size = Vector2(44, 54)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_efrk4"]
+size = Vector2(44, 37)
+
+[node name="Final_boss" type="CharacterBody2D" groups=["Enemy"]]
+collision_layer = 4
+collision_mask = 35
+script = ExtResource("1_4re5e")
+enraged_speed_mult = 5.0
+ToxicEffectScene = SubResource("Resource_4re5e")
+patrol_distance = 50.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2, 2)
+shape = SubResource("CapsuleShape2D_666rq")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(7, -15)
+scale = Vector2(0.605469, 0.650391)
+sprite_frames = ExtResource("1_odkbm")
+animation = &"attack1"
+frame_progress = 0.200652
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="."]
+position = Vector2(4, -12)
+scale = Vector2(0.709473, 0.600586)
+sprite_frames = ExtResource("2_4re5e")
+animation = &"walk"
+frame_progress = 0.431486
+
+[node name="DetectionArea" type="Area2D" parent="."]
+collision_layer = 8
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea"]
+position = Vector2(28, 0)
+shape = SubResource("RectangleShape2D_4re5e")
+
+[node name="AttackHitBox" type="Area2D" parent="."]
+position = Vector2(89, 69)
+collision_layer = 16
+collision_mask = 2
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitBox"]
+position = Vector2(12, 0)
+shape = SubResource("RectangleShape2D_efrk4")
+debug_color = Color(0.9185, 0.139605, 0.612016, 0.42)
+
+[node name="attack_cooldown_timer" type="Timer" parent="."]
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="WarningLabel" type="Label" parent="UI"]
+offset_left = 297.0
+offset_top = 153.0
+offset_right = 719.0
+offset_bottom = 305.0
+theme_override_colors/font_color = Color(0.993539, 0, 0.214381, 1)
+theme_override_font_sizes/font_size = 20
+text = "WARNING!!! FINAL BOSS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VictoryLabel" type="Label" parent="UI"]
+offset_left = 415.0
+offset_top = 195.0
+offset_right = 585.0
+offset_bottom = 264.0
+theme_override_colors/font_color = Color(0.983327, 0.774582, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "Victory"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RestartBtn" type="Button" parent="UI"]
+offset_left = 409.0
+offset_top = 277.0
+offset_right = 474.0
+offset_bottom = 339.0
+text = "Restart"
+
+[node name="MainMenuBtn" type="Button" parent="UI"]
+offset_left = 503.0
+offset_top = 278.0
+offset_right = 599.0
+offset_bottom = 339.0
+text = "Main Menu"
+
+[node name="BossHealthBar" type="TextureProgressBar" parent="UI"]
+visible = false
+offset_left = 117.0
+offset_top = 431.0
+offset_right = 440.0
+offset_bottom = 448.0
+max_value = 20.0
+fill_mode = 1
+
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
+[connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_body_exited"]
+[connection signal="body_entered" from="AttackHitBox" to="." method="_on_attack_hitbox_body_entered"]

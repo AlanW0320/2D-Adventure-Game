@@ -1,0 +1,50 @@
+[gd_scene load_steps=2 format=3 uid="uid://cl1ktwk4qd3mw"]
+
+[ext_resource type="Script" uid="uid://f6if1dq3lkft" path="res://Scenes/Defeat/defeat.gd" id="1_h8duf"]
+
+[node name="defeat" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_h8duf")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -159.0
+offset_top = 116.0
+offset_right = 163.0
+offset_bottom = 253.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.780392, 0, 0, 1)
+theme_override_font_sizes/font_size = 100
+text = "Defeat"
+
+[node name="Restart" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 459.0
+offset_top = 346.0
+offset_right = 524.0
+offset_bottom = 377.0
+text = "Restart"
+
+[node name="Home" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 661.0
+offset_top = 345.0
+offset_right = 716.0
+offset_bottom = 376.0
+text = "Home"

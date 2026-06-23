@@ -1,0 +1,455 @@
+[gd_scene load_steps=99 format=3 uid="uid://dki6bww5vtpp2"]
+
+[ext_resource type="Script" uid="uid://dp8eoveo25q5y" path="res://Scripts/Enemy_Script/melee_enemy.gd" id="1_m1htj"]
+[ext_resource type="Texture2D" uid="uid://badfboornwxyb" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_000.png" id="2_er4rj"]
+[ext_resource type="Texture2D" uid="uid://b0jjt2j5f0tar" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_000.png" id="2_imorw"]
+[ext_resource type="Texture2D" uid="uid://cuaqb11i03g6g" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_000.png" id="2_r4hc8"]
+[ext_resource type="Texture2D" uid="uid://chail3d4v6cc5" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_001.png" id="3_0vprv"]
+[ext_resource type="Texture2D" uid="uid://d6u070vxpdw4" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_001.png" id="3_rnida"]
+[ext_resource type="Texture2D" uid="uid://xcb3ftxa56ih" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_001.png" id="3_umsle"]
+[ext_resource type="Texture2D" uid="uid://bei6gs28kr0of" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_002.png" id="4_0wn7q"]
+[ext_resource type="Texture2D" uid="uid://e1vbvyrtj6m4" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_002.png" id="4_ovthj"]
+[ext_resource type="Texture2D" uid="uid://rfj0sj3r8wy4" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_002.png" id="4_rd5e4"]
+[ext_resource type="Texture2D" uid="uid://br4ppfvc6esmj" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_003.png" id="5_8g02r"]
+[ext_resource type="Texture2D" uid="uid://bfawgoh3d81oy" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_003.png" id="5_l2hgq"]
+[ext_resource type="Texture2D" uid="uid://4n2m14ft0yu6" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_003.png" id="5_n05hl"]
+[ext_resource type="Texture2D" uid="uid://dhv4rqoeogfi" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_004.png" id="6_1vdrv"]
+[ext_resource type="Texture2D" uid="uid://cpsuk5bllre75" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_004.png" id="6_318ex"]
+[ext_resource type="Texture2D" uid="uid://dmvd0hn5alq8g" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_004.png" id="6_x87i4"]
+[ext_resource type="Texture2D" uid="uid://b0vqlyns4gslo" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_005.png" id="7_5sdbb"]
+[ext_resource type="Texture2D" uid="uid://c5hevqt7sjd38" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_005.png" id="7_54k7x"]
+[ext_resource type="Texture2D" uid="uid://d1clbwymcoyo1" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_005.png" id="7_upvep"]
+[ext_resource type="Texture2D" uid="uid://or1m1leomkol" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_006.png" id="8_hfgpu"]
+[ext_resource type="Texture2D" uid="uid://celo8sfcthuv5" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_006.png" id="8_wb3kq"]
+[ext_resource type="Texture2D" uid="uid://cepl5tr05jvan" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_006.png" id="8_xosj1"]
+[ext_resource type="Texture2D" uid="uid://brag4uneih2ga" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_007.png" id="9_kec1a"]
+[ext_resource type="Texture2D" uid="uid://pjaft4qwmr2j" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_007.png" id="9_ravfn"]
+[ext_resource type="Texture2D" uid="uid://c3u0uwtra1rlx" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_007.png" id="9_xju7k"]
+[ext_resource type="Texture2D" uid="uid://cqu5c4knxkknf" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_008.png" id="10_c8a7u"]
+[ext_resource type="Texture2D" uid="uid://detkqy1gxe5g7" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_008.png" id="10_c10jr"]
+[ext_resource type="Texture2D" uid="uid://b1vrlp4lm5kbi" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_008.png" id="10_sc8lj"]
+[ext_resource type="Texture2D" uid="uid://dg5ty2ks2s087" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_009.png" id="11_7ax1t"]
+[ext_resource type="Texture2D" uid="uid://da3pny56bv2dr" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_009.png" id="11_a5wyl"]
+[ext_resource type="Texture2D" uid="uid://ded70rfyqy3y0" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_009.png" id="11_tivof"]
+[ext_resource type="Texture2D" uid="uid://b44tehw0as11h" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_010.png" id="12_1yp63"]
+[ext_resource type="Texture2D" uid="uid://dtxnjk4tyac6j" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_010.png" id="12_i0krw"]
+[ext_resource type="Texture2D" uid="uid://ryg1bas6wmus" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_010.png" id="12_ysecm"]
+[ext_resource type="Texture2D" uid="uid://dml2s67hkjm67" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_011.png" id="13_6c7m4"]
+[ext_resource type="Texture2D" uid="uid://dpvwprildxf2n" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_011.png" id="13_bly65"]
+[ext_resource type="Texture2D" uid="uid://bxb5pe8yw6gag" path="res://Enemy/Sprites/PNG Sequences/Slashing/0_Skeleton_Crusader_Slashing_011.png" id="13_vfsd3"]
+[ext_resource type="Texture2D" uid="uid://bi4yyciv7ndsc" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_012.png" id="14_cjbcs"]
+[ext_resource type="Texture2D" uid="uid://1v5ti477d725" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_012.png" id="14_r4hc8"]
+[ext_resource type="Texture2D" uid="uid://cqggvccrjllgd" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_013.png" id="15_26boc"]
+[ext_resource type="Texture2D" uid="uid://cbq6rdlkyuof" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_013.png" id="15_umsle"]
+[ext_resource type="Texture2D" uid="uid://5v7gdbw7lck8" path="res://Enemy/Sprites/PNG Sequences/Dying/0_Skeleton_Crusader_Dying_014.png" id="16_0wn7q"]
+[ext_resource type="Texture2D" uid="uid://cxyt6fr6lnpgp" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_014.png" id="16_q1bo7"]
+[ext_resource type="Texture2D" uid="uid://ginx71yij2bm" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_015.png" id="17_hp3pd"]
+[ext_resource type="Texture2D" uid="uid://cim4b5qfg4fjx" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_016.png" id="18_04nij"]
+[ext_resource type="Texture2D" uid="uid://bw5kbs6lcr7xr" path="res://Enemy/Sprites/PNG Sequences/Idle/0_Skeleton_Crusader_Idle_017.png" id="19_dkrmf"]
+[ext_resource type="Texture2D" uid="uid://dr6ypq0hyqu8t" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_000.png" id="21_j1qmk"]
+[ext_resource type="Texture2D" uid="uid://cef7be3dy8e5f" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_001.png" id="22_2r2pf"]
+[ext_resource type="Texture2D" uid="uid://cm07d8aypyf87" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_002.png" id="23_veiab"]
+[ext_resource type="Texture2D" uid="uid://hyvat2fg0kuk" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_003.png" id="24_bm8ta"]
+[ext_resource type="Texture2D" uid="uid://diixkc3wlycr0" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_004.png" id="25_c7vjo"]
+[ext_resource type="Texture2D" uid="uid://bd25grq1j8ruv" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_005.png" id="26_cwafq"]
+[ext_resource type="Texture2D" uid="uid://b5ff1y8v420ta" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_006.png" id="27_gopdq"]
+[ext_resource type="Texture2D" uid="uid://d0d5xugdcr12a" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_007.png" id="28_cno1d"]
+[ext_resource type="Texture2D" uid="uid://bbqnstycl3gy8" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_008.png" id="29_0yfvf"]
+[ext_resource type="Texture2D" uid="uid://by58ghy7oxdot" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_000.png" id="29_uw8xp"]
+[ext_resource type="Texture2D" uid="uid://x08w2yx3h6xo" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_009.png" id="30_62jqb"]
+[ext_resource type="Texture2D" uid="uid://b37t06ibjjmg0" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_001.png" id="30_liggs"]
+[ext_resource type="Texture2D" uid="uid://dc65fwt5spae3" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_002.png" id="31_hyu42"]
+[ext_resource type="Texture2D" uid="uid://38srt72f0p3k" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_010.png" id="31_oh623"]
+[ext_resource type="Texture2D" uid="uid://xbhmwcgyerep" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_003.png" id="32_6c6xa"]
+[ext_resource type="Texture2D" uid="uid://cqhk48tp2s2qv" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_011.png" id="32_dvjss"]
+[ext_resource type="Texture2D" uid="uid://dt54va24yx6jp" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_012.png" id="33_8a5qp"]
+[ext_resource type="Texture2D" uid="uid://bgvbv4ds2wcbt" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_004.png" id="33_11pl1"]
+[ext_resource type="Texture2D" uid="uid://ds1hc71khvkas" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_005.png" id="34_5it3v"]
+[ext_resource type="Texture2D" uid="uid://crumkrcesvoxp" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_013.png" id="34_er4rj"]
+[ext_resource type="Texture2D" uid="uid://ugmhobvdb8u7" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_006.png" id="35_arv6k"]
+[ext_resource type="Texture2D" uid="uid://ccbm4m5q07i2" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_014.png" id="35_rnida"]
+[ext_resource type="Texture2D" uid="uid://p3kudknlv031" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_007.png" id="36_lhwaj"]
+[ext_resource type="Texture2D" uid="uid://40e13gv2qg5a" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_015.png" id="36_rd5e4"]
+[ext_resource type="Texture2D" uid="uid://dk37303jvqsi5" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_016.png" id="37_8g02r"]
+[ext_resource type="Texture2D" uid="uid://ew3qldk4i3f7" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_008.png" id="37_tldb3"]
+[ext_resource type="Texture2D" uid="uid://dxe0p4cbkxpsf" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_009.png" id="38_irymw"]
+[ext_resource type="Texture2D" uid="uid://s58jiapeyjod" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_017.png" id="38_x87i4"]
+[ext_resource type="Texture2D" uid="uid://n81xy7m5yp2d" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_010.png" id="39_p32ei"]
+[ext_resource type="Texture2D" uid="uid://be4lax2glt276" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_018.png" id="39_upvep"]
+[ext_resource type="Texture2D" uid="uid://l0ktr6qltded" path="res://Enemy/Sprites/PNG Sequences/Hurt/0_Skeleton_Crusader_Hurt_011.png" id="40_tqust"]
+[ext_resource type="Texture2D" uid="uid://cjyxx5m876m1g" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_019.png" id="40_xosj1"]
+[ext_resource type="Texture2D" uid="uid://dt2qgciq8weam" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_020.png" id="41_ravfn"]
+[ext_resource type="Texture2D" uid="uid://sewvu3mcm3d" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_021.png" id="42_sc8lj"]
+[ext_resource type="Texture2D" uid="uid://drk2qbsv6s4of" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_022.png" id="43_a5wyl"]
+[ext_resource type="Texture2D" uid="uid://c3nstupswwn1" path="res://Enemy/Sprites/PNG Sequences/Walking/0_Skeleton_Crusader_Walking_023.png" id="44_1yp63"]
+[ext_resource type="Texture2D" uid="uid://dwj1h1n6jhew5" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_000.png" id="47_f34u8"]
+[ext_resource type="Texture2D" uid="uid://bd672jlhepttt" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_001.png" id="48_pnbs3"]
+[ext_resource type="Texture2D" uid="uid://c280an1u8i4er" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_002.png" id="49_qlvhg"]
+[ext_resource type="Texture2D" uid="uid://gb6i2afvtbw7" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_003.png" id="50_36i08"]
+[ext_resource type="Texture2D" uid="uid://cdgj0yfvgy70x" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_004.png" id="51_ydlbi"]
+[ext_resource type="Texture2D" uid="uid://blv1penrfwk5m" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_005.png" id="52_tf876"]
+[ext_resource type="Texture2D" uid="uid://b15qcyw17y27" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_006.png" id="53_v2yot"]
+[ext_resource type="Texture2D" uid="uid://ci5mfe3xavw6j" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_007.png" id="54_s3t6j"]
+[ext_resource type="Texture2D" uid="uid://t6uw2aahqcpb" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_008.png" id="55_m8y6l"]
+[ext_resource type="Texture2D" uid="uid://bwgnpvm4cfg0d" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_009.png" id="56_wkllc"]
+[ext_resource type="Texture2D" uid="uid://b6igr4p7tttby" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_010.png" id="57_358lc"]
+[ext_resource type="Texture2D" uid="uid://mesn1xjc7i8r" path="res://Enemy/Sprites/PNG Sequences/Running/0_Skeleton_Crusader_Running_011.png" id="58_3crc8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ntwgn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_r4hc8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_umsle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0wn7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_n05hl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_318ex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_54k7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_wb3kq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_kec1a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_c10jr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7ax1t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_i0krw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_vfsd3")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 18.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_er4rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_rnida")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_rd5e4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_8g02r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_x87i4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_upvep")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_xosj1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ravfn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sc8lj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_a5wyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_1yp63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_6c7m4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_r4hc8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_umsle")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_0wn7q")
+}],
+"loop": false,
+"name": &"dead",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_uw8xp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_liggs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_hyu42")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_6c6xa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_11pl1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_5it3v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_arv6k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_lhwaj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_tldb3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_irymw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_p32ei")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_tqust")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 18.0
+}, {
+"frames": [{
+"duration": 0.5,
+"texture": ExtResource("2_imorw")
+}, {
+"duration": 0.5,
+"texture": ExtResource("3_0vprv")
+}, {
+"duration": 0.5,
+"texture": ExtResource("4_ovthj")
+}, {
+"duration": 0.5,
+"texture": ExtResource("5_l2hgq")
+}, {
+"duration": 0.5,
+"texture": ExtResource("6_1vdrv")
+}, {
+"duration": 0.5,
+"texture": ExtResource("7_5sdbb")
+}, {
+"duration": 0.5,
+"texture": ExtResource("8_hfgpu")
+}, {
+"duration": 0.5,
+"texture": ExtResource("9_xju7k")
+}, {
+"duration": 0.5,
+"texture": ExtResource("10_c8a7u")
+}, {
+"duration": 0.5,
+"texture": ExtResource("11_tivof")
+}, {
+"duration": 0.5,
+"texture": ExtResource("12_ysecm")
+}, {
+"duration": 0.5,
+"texture": ExtResource("13_bly65")
+}, {
+"duration": 0.5,
+"texture": ExtResource("14_cjbcs")
+}, {
+"duration": 0.5,
+"texture": ExtResource("15_26boc")
+}, {
+"duration": 0.5,
+"texture": ExtResource("16_q1bo7")
+}, {
+"duration": 0.5,
+"texture": ExtResource("17_hp3pd")
+}, {
+"duration": 0.5,
+"texture": ExtResource("18_04nij")
+}, {
+"duration": 0.5,
+"texture": ExtResource("19_dkrmf")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 13.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("47_f34u8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_pnbs3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_qlvhg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_36i08")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_ydlbi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_tf876")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_v2yot")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_s3t6j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_m8y6l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_wkllc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_358lc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_3crc8")
+}],
+"loop": true,
+"name": &"running",
+"speed": 18.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_j1qmk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_2r2pf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_veiab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_bm8ta")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_c7vjo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_cwafq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_gopdq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_cno1d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_0yfvf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_62jqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_oh623")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_dvjss")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_8a5qp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_er4rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_rnida")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_rd5e4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_8g02r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_x87i4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_upvep")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_xosj1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_ravfn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_sc8lj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_a5wyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_1yp63")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 20.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_doij8"]
+radius = 9.0
+height = 26.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pnbs3"]
+size = Vector2(6, 13.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f34u8"]
+size = Vector2(27, 17.7188)
+
+[node name="Melee_Enemy" type="CharacterBody2D" groups=["Enemy"]]
+collision_layer = 4
+collision_mask = 35
+script = ExtResource("1_m1htj")
+idle_time = 0.5
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(117, 60)
+scale = Vector2(0.0472222, 0.0511112)
+sprite_frames = SubResource("SpriteFrames_ntwgn")
+animation = &"attack"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(116, 61)
+shape = SubResource("CapsuleShape2D_doij8")
+
+[node name="DetectionArea" type="Area2D" parent="."]
+collision_layer = 8
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea"]
+position = Vector2(120, 62)
+shape = SubResource("RectangleShape2D_pnbs3")
+
+[node name="AttackHitBox" type="Area2D" parent="."]
+collision_layer = 16
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitBox"]
+position = Vector2(118, 61)
+shape = SubResource("RectangleShape2D_f34u8")
+debug_color = Color(0.985297, 0, 0.335169, 0.42)
+
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
+[connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_body_exited"]
+[connection signal="body_entered" from="AttackHitBox" to="." method="_on_attack_hit_box_body_entered"]

@@ -1,0 +1,66 @@
+[gd_scene load_steps=13 format=3 uid="uid://c8riud5hkjjm"]
+
+[ext_resource type="Script" uid="uid://c5a4yaom5t1sy" path="res://Sounds/sound_manager.gd" id="1_qt0tq"]
+[ext_resource type="AudioStream" uid="uid://c6dj0oilai5jh" path="res://Assets/music/Title.wav" id="2_33u3l"]
+[ext_resource type="AudioStream" uid="uid://b134c2e5rwr7u" path="res://Assets/music/GamePlay.wav" id="3_ufy5j"]
+[ext_resource type="AudioStream" uid="uid://ctkf73325yghy" path="res://Assets/music/Ending.wav" id="4_loc3n"]
+[ext_resource type="AudioStream" uid="uid://de6684be3anlu" path="res://Assets/SoundEffects/Attack.wav" id="5_6qnd0"]
+[ext_resource type="AudioStream" uid="uid://1buwox1op80m" path="res://Assets/SoundEffects/Button.wav" id="6_j6jge"]
+[ext_resource type="AudioStream" uid="uid://brr57gijfnc26" path="res://Assets/SoundEffects/Dash.wav" id="7_ektlu"]
+[ext_resource type="AudioStream" uid="uid://c3wfwiupee1so" path="res://Assets/SoundEffects/Death.wav" id="8_6a3wx"]
+[ext_resource type="AudioStream" uid="uid://b0hccfes0srt7" path="res://Assets/SoundEffects/Jump.wav" id="9_ifylu"]
+[ext_resource type="AudioStream" uid="uid://b4e425clicxb8" path="res://Assets/SoundEffects/Land.wav" id="10_s8jmn"]
+[ext_resource type="AudioStream" uid="uid://b7nuoevd7ajk8" path="res://Assets/SoundEffects/LevelComplete.wav" id="11_5hfb7"]
+[ext_resource type="AudioStream" uid="uid://bigx6jaga52as" path="res://Assets/SoundEffects/Logo.wav" id="12_kdpby"]
+
+[node name="SoundManager" type="Node2D"]
+script = ExtResource("1_qt0tq")
+
+[node name="Music" type="Node2D" parent="."]
+
+[node name="TitleScreenMusic" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("2_33u3l")
+bus = &"BGM"
+
+[node name="GamePlayMusic" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("3_ufy5j")
+bus = &"BGM"
+
+[node name="EndingMusic" type="AudioStreamPlayer" parent="Music"]
+stream = ExtResource("4_loc3n")
+bus = &"BGM"
+
+[node name="SoundEffects" type="Node2D" parent="."]
+
+[node name="AttackSound" type="AudioStreamPlayer" parent="SoundEffects"]
+stream = ExtResource("5_6qnd0")
+bus = &"SFX"
+
+[node name="ButtonSound" type="AudioStreamPlayer" parent="SoundEffects"]
+stream = ExtResource("6_j6jge")
+bus = &"SFX"
+
+[node name="DashSound" type="AudioStreamPlayer" parent="SoundEffects"]
+stream = ExtResource("7_ektlu")
+bus = &"SFX"
+
+[node name="DeathSound" type="AudioStreamPlayer" parent="SoundEffects"]
+stream = ExtResource("8_6a3wx")
+bus = &"SFX"
+
+[node name="JumpSound" type="AudioStreamPlayer" parent="SoundEffects"]
+stream = ExtResource("9_ifylu")
+bus = &"SFX"
+
+[node name="LandSound" type="AudioStreamPlayer" parent="SoundEffects"]
+stream = ExtResource("10_s8jmn")
+bus = &"SFX"
+
+[node name="LevelCompleteSound" type="AudioStreamPlayer" parent="SoundEffects"]
+stream = ExtResource("11_5hfb7")
+bus = &"SFX"
+
+[node name="LogoSound" type="AudioStreamPlayer" parent="SoundEffects"]
+stream = ExtResource("12_kdpby")
+volume_db = -10.0
+bus = &"SFX"

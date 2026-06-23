@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c00q3p6h4x8r7"
+path="res://.godot/imported/JDSherbert - Nostalgia Music Pack - Saturday Morning Cartoons.ogg-87f9ee43abb0dadfe4fb00cbe66324f8.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/BGM/JDSherbert - Nostalgia Music Pack [FREE]/JDSherbert - Nostalgia Music Pack [FREE]/ogg/JDSherbert - Nostalgia Music Pack - Saturday Morning Cartoons.ogg"
+dest_files=["res://.godot/imported/JDSherbert - Nostalgia Music Pack - Saturday Morning Cartoons.ogg-87f9ee43abb0dadfe4fb00cbe66324f8.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

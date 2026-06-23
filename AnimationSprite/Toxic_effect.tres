@@ -1,0 +1,42 @@
+[gd_resource type="SpriteFrames" load_steps=5 format=3 uid="uid://81kcoi2n6h3e"]
+
+[ext_resource type="Texture2D" uid="uid://b1o33bjcx7iu7" path="res://Enemy/Sprites/vecteezy_bad-smell-green-smoke-and-toxic-isolated-clouds_16263392-removebg-preview.png" id="1_fjfxw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wn4pd"]
+atlas = ExtResource("1_fjfxw")
+region = Rect2(684, 0, 114, 114)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v2yb5"]
+atlas = ExtResource("1_fjfxw")
+region = Rect2(0, 0, 167, 124)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_erjba"]
+atlas = ExtResource("1_fjfxw")
+region = Rect2(570, 114, 114, 114)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wn4pd")
+}],
+"loop": true,
+"name": &"close",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v2yb5")
+}],
+"loop": true,
+"name": &"close2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_erjba")
+}],
+"loop": true,
+"name": &"long",
+"speed": 2.0
+}]

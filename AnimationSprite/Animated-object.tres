@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" load_steps=6 format=3 uid="uid://b0u8tiwnj6q4t"]
+
+[ext_resource type="Texture2D" uid="uid://b7nqhe8ndlrsu" path="res://Assets/Animated_Object/Flag.png" id="1_tkqtl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tkqtl"]
+atlas = ExtResource("1_tkqtl")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5wqfw"]
+atlas = ExtResource("1_tkqtl")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ennn"]
+atlas = ExtResource("1_tkqtl")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s8462"]
+atlas = ExtResource("1_tkqtl")
+region = Rect2(144, 0, 48, 48)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tkqtl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5wqfw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ennn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s8462")
+}],
+"loop": true,
+"name": &"Flag",
+"speed": 5.0
+}]

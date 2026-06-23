@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b8cap3mg3p47o"
+path="res://.godot/imported/JDSherbert - Nostalgia Music Pack - The 90's RomCom.mp3-914353c68516e4e46c258b4991bcd1ce.mp3str"
+
+[deps]
+
+source_file="res://Assets/BGM/JDSherbert - Nostalgia Music Pack [FREE]/JDSherbert - Nostalgia Music Pack [FREE]/mp3/JDSherbert - Nostalgia Music Pack - The 90's RomCom.mp3"
+dest_files=["res://.godot/imported/JDSherbert - Nostalgia Music Pack - The 90's RomCom.mp3-914353c68516e4e46c258b4991bcd1ce.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

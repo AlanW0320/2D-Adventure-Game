@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://4b28ywj6bgkd"
+path="res://.godot/imported/JDSherbert - Nostalgia Music Pack - Link Cable.ogg-732271366c66344e154db81a4c466873.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/BGM/JDSherbert - Nostalgia Music Pack [FREE]/JDSherbert - Nostalgia Music Pack [FREE]/ogg/JDSherbert - Nostalgia Music Pack - Link Cable.ogg"
+dest_files=["res://.godot/imported/JDSherbert - Nostalgia Music Pack - Link Cable.ogg-732271366c66344e154db81a4c466873.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

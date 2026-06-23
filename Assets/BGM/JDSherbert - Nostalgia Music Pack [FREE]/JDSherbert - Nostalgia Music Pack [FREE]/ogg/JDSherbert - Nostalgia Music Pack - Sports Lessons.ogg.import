@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d0ycrxes7l8wd"
+path="res://.godot/imported/JDSherbert - Nostalgia Music Pack - Sports Lessons.ogg-7473f51d5be128a57ef9ce0e05fbc0ef.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/BGM/JDSherbert - Nostalgia Music Pack [FREE]/JDSherbert - Nostalgia Music Pack [FREE]/ogg/JDSherbert - Nostalgia Music Pack - Sports Lessons.ogg"
+dest_files=["res://.godot/imported/JDSherbert - Nostalgia Music Pack - Sports Lessons.ogg-7473f51d5be128a57ef9ce0e05fbc0ef.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

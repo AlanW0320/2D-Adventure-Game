@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3 uid="uid://b486rteoar8y2"]
+
+[ext_resource type="Texture2D" uid="uid://cki7rq54trdut" path="res://Assets/Background/Background.webp" id="1_2kvo4"]
+
+[node name="background" type="TextureRect"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_2kvo4")

@@ -1,0 +1,55 @@
+[gd_scene load_steps=6 format=3 uid="uid://cpnhemht6yixm"]
+
+[ext_resource type="Script" uid="uid://ktct4ddud5l4" path="res://Scripts/Enemy_Script/flying_enemy.gd" id="1_n008h"]
+[ext_resource type="SpriteFrames" uid="uid://dpbqi0voawu8m" path="res://AnimationSprite/Flying_enemy.tres" id="2_u64a4"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ltf7q"]
+radius = 13.0
+height = 34.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nr03r"]
+size = Vector2(10, 46.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_63ebe"]
+size = Vector2(8, 30)
+
+[node name="Flying_Enemy" type="CharacterBody2D" groups=["Enemy"]]
+collision_layer = 4
+collision_mask = 35
+script = ExtResource("1_n008h")
+speed = 70.0
+attack_cooldown = 1.0
+max_health = 5
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(183.5, 144.5)
+scale = Vector2(0.734375, 0.671877)
+sprite_frames = ExtResource("2_u64a4")
+animation = &"attack"
+frame = 14
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(183, 143)
+shape = SubResource("CapsuleShape2D_ltf7q")
+
+[node name="DetectionArea" type="Area2D" parent="."]
+collision_layer = 8
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea"]
+position = Vector2(183, 159)
+shape = SubResource("RectangleShape2D_nr03r")
+
+[node name="AttackHitBox" type="Area2D" parent="."]
+collision_layer = 16
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitBox"]
+position = Vector2(183, 156)
+shape = SubResource("RectangleShape2D_63ebe")
+debug_color = Color(0.979285, 0, 0.389302, 0.42)
+
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
+[connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_body_exited"]
+[connection signal="body_entered" from="AttackHitBox" to="." method="_on_attack_hit_box_body_entered"]

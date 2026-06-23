@@ -1,0 +1,63 @@
+[gd_scene load_steps=2 format=3 uid="uid://dhdy8s2qfetq"]
+
+[ext_resource type="Script" uid="uid://cybou0vhsfnpt" path="res://Items/Star/control.gd" id="1_enr38"]
+
+[node name="LevelCompletePopup" type="Node2D"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_enr38")
+
+[node name="Panel" type="Panel" parent="Control"]
+layout_mode = 0
+offset_left = -121.0
+offset_top = -60.0
+offset_right = 126.0
+offset_bottom = 61.0
+
+[node name="MessageLabel" type="Label" parent="Control/Panel"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 31.0
+offset_right = 219.0
+offset_bottom = 54.0
+text = "You've completed Level 3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="Control/Panel/MessageLabel"]
+offset_top = -21.0
+offset_right = 195.0
+offset_bottom = 2.0
+text = "Congratulations!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Home" type="Button" parent="Control/Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.247
+anchor_top = 0.781
+anchor_right = 0.247
+anchor_bottom = 0.781
+offset_left = -40.093
+offset_top = -16.501
+offset_right = 44.907
+offset_bottom = 14.499
+text = "Home"
+
+[node name="Next" type="Button" parent="Control/Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.751
+anchor_top = 0.781
+anchor_right = 0.751
+anchor_bottom = 0.781
+offset_left = -45.469
+offset_top = -15.501
+offset_right = 44.531
+offset_bottom = 16.499
+text = "Next Level"

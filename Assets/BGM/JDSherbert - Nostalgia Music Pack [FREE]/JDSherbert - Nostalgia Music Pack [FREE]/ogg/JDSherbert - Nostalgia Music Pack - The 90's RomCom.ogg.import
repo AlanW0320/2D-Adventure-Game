@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bpswxa4thmy3u"
+path="res://.godot/imported/JDSherbert - Nostalgia Music Pack - The 90's RomCom.ogg-81ec696f4964186b5d95ba2f40396538.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/BGM/JDSherbert - Nostalgia Music Pack [FREE]/JDSherbert - Nostalgia Music Pack [FREE]/ogg/JDSherbert - Nostalgia Music Pack - The 90's RomCom.ogg"
+dest_files=["res://.godot/imported/JDSherbert - Nostalgia Music Pack - The 90's RomCom.ogg-81ec696f4964186b5d95ba2f40396538.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
