@@ -44,19 +44,5 @@ Notes:
 
 ---
 
-## Contributing
-- Open an issue for bugs or feature ideas.
-- Fork and submit a pull request for code changes.
-- Keep changes focused to one topic per PR; test by running the project in Godot 4.4.
-- Follow Godot/GDScript style conventions (clear node paths, use @onready where appropriate, keep scene/script responsibilities isolated).
-
----
-
-## Credits & notes
-- Scripter (in-source): Teh Kuan Yew — Student ID: 2204999 (see `Player/Global.gd` and `Player/gui.gd`)
-- The `ChocoPixel_EchoesOfTheHunger` folder contains exported builds and a final report associated with the assignment; it includes large binary files.
-
----
-
 ## License
 No license file is present in the repository. If you want this project to be open-source, consider adding a LICENSE (MIT is a common choice for small prototypes).
