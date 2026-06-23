@@ -60,9 +60,3 @@ Notes:
 
 ## License
 No license file is present in the repository. If you want this project to be open-source, consider adding a LICENSE (MIT is a common choice for small prototypes).
-
----
-
-If you'd like, I can:
-- Create this README.md in the repository for you, or
-- Trim/change sections (add screenshots, exports, or a chosen license) — tell me what to include.
